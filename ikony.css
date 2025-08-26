@@ -1,0 +1,6 @@
+.icon {
+  width: 24px;
+  height: 24px;
+  background: url("https://i.imgur.com/RqKQHmO.png") no-repeat center;
+  background-size: cover; /* dopasowanie do kwadratu */
+}
